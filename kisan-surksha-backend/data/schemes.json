@@ -1,0 +1,556 @@
+[
+  {
+    "id": 1,
+    "name": "PM-KISAN",
+    "description": "Income support of ₹6,000 per year to eligible farmer families.",
+    "eligibility": ["Small & Marginal Farmers", "Landholding farmers"],
+    "benefits": "₹2,000 in three installments per year",
+    "tags": ["income", "central"],
+    "official_link": "https://pmkisan.gov.in"
+  },
+  {
+    "id": 2,
+    "name": "Pradhan Mantri Fasal Bima Yojana",
+    "description": "Crop insurance scheme to protect farmers against crop loss.",
+    "eligibility": ["All farmers", "Loanee & Non-loanee"],
+    "benefits": "Low premium crop insurance",
+    "tags": ["insurance", "risk"],
+    "official_link": "https://pmfby.gov.in"
+  },
+  {
+    "id": 3,
+    "name": "Kisan Credit Card",
+    "description": "Credit support for farmers to meet cultivation needs.",
+    "eligibility": ["All farmers", "Tenant farmers"],
+    "benefits": "Short-term loans at subsidized interest",
+    "tags": ["credit", "loan"],
+    "official_link": "https://www.myscheme.gov.in/schemes/kcc"
+  }
+  ,
+  {
+    "id": 4,
+    "name": "National Food Security Mission",
+    "description": "Increase production of rice, wheat, pulses and commercial crops.",
+    "eligibility": ["All farmers", "Cooperatives", "FPOs"],
+    "benefits": "Subsidy on seeds, implements up to 50%",
+    "category": "subsidy",
+    "tags": ["production", "food security"],
+    "official_link": "https://nfsm.gov.in",
+    "max_benefit": "₹50,000"
+  },
+  {
+    "id": 5,
+    "name": "Paramparagat Krishi Vikas Yojana",
+    "description": "Promote organic farming among farmers.",
+    "eligibility": ["Organic farmers", "Farmers groups"],
+    "benefits": "₹50,000 per hectare for 3 years",
+    "category": "subsidy",
+    "tags": ["organic", "sustainable"],
+    "official_link": "https://pgsindia-ncof.gov.in",
+    "max_benefit": "₹1,50,000"
+  },
+  {
+    "id": 6,
+    "name": "National Horticulture Mission",
+    "description": "Promote holistic growth of horticulture sector.",
+    "eligibility": ["Horticulture farmers", "Nursery growers"],
+    "benefits": "Subsidy up to 50% on infrastructure",
+    "category": "subsidy",
+    "tags": ["horticulture", "fruits", "vegetables"],
+    "official_link": "https://nhb.gov.in",
+    "max_benefit": "₹25 lakh"
+  },
+  {
+    "id": 7,
+    "name": "Dairy Entrepreneurship Development Scheme",
+    "description": "Promote self-employment in dairy sector.",
+    "eligibility": ["Dairy farmers", "Unemployed youth"],
+    "benefits": "25-33% subsidy on project cost",
+    "category": "credit",
+    "tags": ["dairy", "livestock"],
+    "official_link": "https://www.nddb.coop",
+    "max_benefit": "₹24 lakh"
+  },
+  {
+    "id": 8,
+    "name": "National Livestock Mission",
+    "description": "Ensure sustainable development of livestock sector.",
+    "eligibility": ["Livestock farmers", "Women SHGs"],
+    "benefits": "Subsidy on feed, equipment, insurance",
+    "category": "subsidy",
+    "tags": ["livestock", "poultry", "goat"],
+    "official_link": "https://dahd.nic.in",
+    "max_benefit": "₹5 lakh"
+  },
+  {
+    "id": 9,
+    "name": "Pradhan Mantri Krishi Sinchai Yojana",
+    "description": "Improve farm productivity through irrigation.",
+    "eligibility": ["All farmers", "Water user groups"],
+    "benefits": "Subsidy on micro-irrigation systems",
+    "category": "subsidy",
+    "tags": ["irrigation", "water"],
+    "official_link": "https://pmksy.gov.in",
+    "max_benefit": "₹5 lakh"
+  },
+  {
+    "id": 10,
+    "name": "Soil Health Card Scheme",
+    "description": "Provide soil health information to farmers.",
+    "eligibility": ["All farmers", "Land owners"],
+    "benefits": "Free soil testing every 3 years",
+    "category": "training",
+    "tags": ["soil health", "testing"],
+    "official_link": "https://soilhealth.dac.gov.in"
+  },
+  {
+    "id": 11,
+    "name": "National Mission on Oilseeds & Oil Palm",
+    "description": "Increase production of oilseeds and oil palm.",
+    "eligibility": ["Oilseed farmers", "Plantation owners"],
+    "benefits": "Subsidy on seeds, irrigation, machinery",
+    "category": "subsidy",
+    "tags": ["oilseeds", "edible oil"],
+    "official_link": "https://nmoop.gov.in",
+    "max_benefit": "₹3 lakh"
+  },
+  {
+    "id": 12,
+    "name": "Sub-Mission on Agricultural Mechanization",
+    "description": "Promote farm mechanization among small farmers.",
+    "eligibility": ["Small farmers", "Custom Hiring Centres"],
+    "benefits": "Up to 50% subsidy on machinery",
+    "category": "subsidy",
+    "tags": ["mechanization", "equipment"],
+    "official_link": "https://farmech.dac.gov.in",
+    "max_benefit": "₹10 lakh"
+  },
+  {
+    "id": 13,
+    "name": "Rashtriya Gokul Mission",
+    "description": "Conserve and develop indigenous cattle breeds.",
+    "eligibility": ["Dairy farmers", "Breeders"],
+    "benefits": "Subsidy on cattle purchase, feed",
+    "category": "subsidy",
+    "tags": ["cattle", "indigenous breeds"],
+    "official_link": "https://dahd.nic.in",
+    "max_benefit": "₹2 lakh"
+  },
+  {
+    "id": 14,
+    "name": "National Mission for Sustainable Agriculture",
+    "description": "Promote climate resilient agriculture practices.",
+    "eligibility": ["All farmers", "FPOs"],
+    "benefits": "Subsidy on climate resilient technologies",
+    "category": "subsidy",
+    "tags": ["climate", "sustainable"],
+    "official_link": "https://nmsa.dac.gov.in"
+  },
+  {
+    "id": 15,
+    "name": "Kisan SAMPADA Yojana",
+    "description": "Modernize food processing infrastructure.",
+    "eligibility": ["Agri-entrepreneurs", "FPOs", "Cooperatives"],
+    "benefits": "35-50% subsidy on project cost",
+    "category": "subsidy",
+    "tags": ["processing", "value addition"],
+    "official_link": "https://mofpi.gov.in",
+    "max_benefit": "₹10 crore"
+  },
+  {
+    "id": 16,
+    "name": "Mission for Integrated Development of Horticulture",
+    "description": "Holistic development of horticulture sector.",
+    "eligibility": ["Horticulture farmers", "Nurseries"],
+    "benefits": "Subsidy on inputs, infrastructure, marketing",
+    "category": "subsidy",
+    "tags": ["horticulture", "flowers", "spices"],
+    "official_link": "https://midh.gov.in"
+  },
+  {
+    "id": 17,
+    "name": "National Beekeeping & Honey Mission",
+    "description": "Promote scientific beekeeping and honey production.",
+    "eligibility": ["Beekeepers", "SHGs", "FPOs"],
+    "benefits": "Subsidy on bee colonies, equipment",
+    "category": "subsidy",
+    "tags": ["beekeeping", "honey", "pollination"],
+    "official_link": "https://nbb.gov.in",
+    "max_benefit": "₹4 lakh"
+  },
+  {
+    "id": 18,
+    "name": "Gramin Bhandaran Yojana",
+    "description": "Create scientific storage capacity at farm level.",
+    "eligibility": ["Farmers", "FPOs", "Cooperatives"],
+    "benefits": "25% subsidy on storage infrastructure",
+    "category": "subsidy",
+    "tags": ["storage", "warehousing"],
+    "official_link": "https://agmarknet.gov.in",
+    "max_benefit": "₹50 lakh"
+  },
+  {
+    "id": 19,
+    "name": "Micro Irrigation Fund",
+    "description": "Promote micro irrigation systems.",
+    "eligibility": ["All farmers", "Water user groups"],
+    "benefits": "Subsidy up to 55% on drip/sprinkler",
+    "category": "credit",
+    "tags": ["irrigation", "water saving"],
+    "official_link": "https://ncpah.gov.in"
+  },
+  {
+    "id": 20,
+    "name": "National Bamboo Mission",
+    "description": "Promote holistic growth of bamboo sector.",
+    "eligibility": ["Bamboo growers", "Artisans"],
+    "benefits": "Subsidy on planting, processing units",
+    "category": "subsidy",
+    "tags": ["bamboo", "agroforestry"],
+    "official_link": "https://nbm.nic.in"
+  },
+  {
+    "id": 21,
+    "name": "Pradhan Mantri Matsya Sampada Yojana",
+    "description": "Sustainable development of fisheries sector.",
+    "eligibility": ["Fishermen", "Fish farmers", "SHGs"],
+    "benefits": "40-60% subsidy on infrastructure",
+    "category": "subsidy",
+    "tags": ["fisheries", "aquaculture"],
+    "official_link": "https://pmmsy.dof.gov.in",
+    "max_benefit": "₹50 lakh"
+  },
+  {
+    "id": 22,
+    "name": "Rainfed Area Development Programme",
+    "description": "Increase agricultural productivity in rainfed areas.",
+    "eligibility": ["Rainfed area farmers", "Tribal farmers"],
+    "benefits": "Subsidy on inputs, water harvesting",
+    "category": "subsidy",
+    "tags": ["rainfed", "dryland"],
+    "official_link": "https://nmsa.dac.gov.in"
+  },
+  {
+    "id": 23,
+    "name": "National Project on Organic Farming",
+    "description": "Promote organic farming through capacity building.",
+    "eligibility": ["Organic farmers", "FPOs"],
+    "benefits": "Training, certification subsidy",
+    "category": "training",
+    "tags": ["organic", "certification"],
+    "official_link": "https://pgsindia-ncof.gov.in"
+  },
+  {
+    "id": 24,
+    "name": "Agricultural Marketing Infrastructure Scheme",
+    "description": "Develop marketing infrastructure for farmers.",
+    "eligibility": ["Farmers", "FPOs", "Private entrepreneurs"],
+    "benefits": "25% subsidy on infrastructure",
+    "category": "subsidy",
+    "tags": ["marketing", "market yards"],
+    "official_link": "https://agmarknet.gov.in"
+  },
+  {
+    "id": 25,
+    "name": "National Mission on Agricultural Extension",
+    "description": "Strengthen agricultural extension services.",
+    "eligibility": ["All farmers", "Extension workers"],
+    "benefits": "Training, demonstrations, ICT tools",
+    "category": "training",
+    "tags": ["extension", "training"],
+    "official_link": "https://nmaet.dac.gov.in"
+  },
+  {
+    "id": 26,
+    "name": "Weather Based Crop Insurance",
+    "description": "Insurance based on weather parameters.",
+    "eligibility": ["All farmers", "Horticulture farmers"],
+    "benefits": "Premium subsidy up to 50%",
+    "category": "insurance",
+    "tags": ["weather", "insurance"],
+    "official_link": "https://pmfby.gov.in"
+  },
+  {
+    "id": 27,
+    "name": "Coconut Palm Insurance Scheme",
+    "description": "Insurance coverage for coconut palms.",
+    "eligibility": ["Coconut growers", "Plantation owners"],
+    "benefits": "Premium subsidy up to 50%",
+    "category": "insurance",
+    "tags": ["coconut", "plantation"],
+    "official_link": "https://coconutboard.gov.in"
+  },
+  {
+    "id": 28,
+    "name": "Modified National Agricultural Insurance",
+    "description": "Comprehensive crop insurance for farmers.",
+    "eligibility": ["All farmers", "Loanee farmers"],
+    "benefits": "Premium subsidy for small farmers",
+    "category": "insurance",
+    "tags": ["crop insurance", "risk"],
+    "official_link": "https://agricoop.nic.in"
+  },
+  {
+    "id": 29,
+    "name": "Poultry Venture Capital Fund",
+    "description": "Promote poultry farming as entrepreneurship.",
+    "eligibility": ["Poultry farmers", "Unemployed youth"],
+    "benefits": "Subsidy on project cost",
+    "category": "credit",
+    "tags": ["poultry", "chicken"],
+    "official_link": "https://nhm.nic.in",
+    "max_benefit": "₹25 lakh"
+  },
+  {
+    "id": 30,
+    "name": "Integrated Scheme for Agricultural Marketing",
+    "description": "Create marketing infrastructure for farmers.",
+    "eligibility": ["Farmers", "FPOs", "Private sector"],
+    "benefits": "Subsidy on market infrastructure",
+    "category": "subsidy",
+    "tags": ["marketing", "storage"],
+    "official_link": "https://agmarknet.gov.in"
+  },
+  {
+    "id": 31,
+    "name": "National Project on Bee Development",
+    "description": "Promote beekeeping for income generation.",
+    "eligibility": ["Beekeepers", "Tribal communities"],
+    "benefits": "Free bee colonies, training",
+    "category": "subsidy",
+    "tags": ["beekeeping", "honey"],
+    "official_link": "https://nbb.gov.in"
+  },
+  {
+    "id": 32,
+    "name": "Farmers' Producer Organizations",
+    "description": "Promote collectivization of farmers.",
+    "eligibility": ["Small farmers", "Marginal farmers"],
+    "benefits": "Financial support for FPO formation",
+    "category": "credit",
+    "tags": ["fpo", "collective"],
+    "official_link": "https://sfacindia.com",
+    "max_benefit": "₹18 lakh"
+  },
+  {
+    "id": 33,
+    "name": "National Watershed Development Project",
+    "description": "Soil and water conservation in rainfed areas.",
+    "eligibility": ["Rainfed area farmers", "Watershed communities"],
+    "benefits": "Support for watershed works",
+    "category": "subsidy",
+    "tags": ["watershed", "conservation"],
+    "official_link": "https://nmsa.dac.gov.in"
+  },
+  {
+    "id": 34,
+    "name": "Per Drop More Crop",
+    "description": "Promote micro irrigation for water use efficiency.",
+    "eligibility": ["All farmers", "Horticulture farmers"],
+    "benefits": "55% subsidy on micro irrigation",
+    "category": "subsidy",
+    "tags": ["drip irrigation", "water saving"],
+    "official_link": "https://pmksy.gov.in",
+    "max_benefit": "₹5 lakh"
+  },
+  {
+    "id": 35,
+    "name": "National Mission on Protein Supplements",
+    "description": "Increase availability of protein supplements.",
+    "eligibility": ["Dairy farmers", "Poultry farmers"],
+    "benefits": "Subsidy on feed, fodder development",
+    "category": "subsidy",
+    "tags": ["protein", "animal feed"],
+    "official_link": "https://dahd.nic.in"
+  },
+  {
+    "id": 36,
+    "name": "Agri-Clinic & Agri-Business Centres",
+    "description": "Promote agri-entrepreneurship among youth.",
+    "eligibility": ["Agriculture graduates", "Diploma holders"],
+    "benefits": "Subsidy up to 36% on project cost",
+    "category": "credit",
+    "tags": ["agribusiness", "entrepreneurship"],
+    "official_link": "https://agriclinics.net",
+    "max_benefit": "₹20 lakh"
+  },
+  {
+    "id": 37,
+    "name": "National Mission on Seed Spices",
+    "description": "Promote production of seed spices.",
+    "eligibility": ["Spice growers", "FPOs"],
+    "benefits": "Subsidy on seeds, processing",
+    "category": "subsidy",
+    "tags": ["spices", "cumin", "coriander"],
+    "official_link": "https://dac.gov.in"
+  },
+  {
+    "id": 38,
+    "name": "Integrated Farming System",
+    "description": "Promote integrated farming for sustainability.",
+    "eligibility": ["Small farmers", "Marginal farmers"],
+    "benefits": "Support for integrated farming models",
+    "category": "training",
+    "tags": ["integrated farming", "diversification"],
+    "official_link": "https://icar.org.in"
+  },
+  {
+    "id": 39,
+    "name": "Farm Machinery Training & Testing Institutes",
+    "description": "Training on farm machinery operation.",
+    "eligibility": ["Farmers", "Youth", "Mechanics"],
+    "benefits": "Free/subsidized training programs",
+    "category": "training",
+    "tags": ["machinery", "training"],
+    "official_link": "https://fmiti.gov.in"
+  },
+  {
+    "id": 40,
+    "name": "National Agricultural Higher Education Project",
+    "description": "Strengthen agricultural education.",
+    "eligibility": ["Agriculture students", "Researchers"],
+    "benefits": "Scholarships, infrastructure support",
+    "category": "training",
+    "tags": ["education", "research"],
+    "official_link": "https://nahep.icar.gov.in"
+  },
+  {
+    "id": 41,
+    "name": "Pradhan Mantri Kisan Maan Dhan Yojana",
+    "description": "Pension scheme for small and marginal farmers.",
+    "eligibility": ["Small farmers", "Age 18-40 years"],
+    "benefits": "₹3000 monthly pension after 60 years",
+    "category": "insurance",
+    "tags": ["pension", "social security"],
+    "official_link": "https://pmkmy.gov.in",
+    "max_benefit": "₹36,000/year"
+  },
+  {
+    "id": 42,
+    "name": "National Mission on Edible Oils - Oil Palm",
+    "description": "Increase domestic production of edible oils.",
+    "eligibility": ["Oil palm growers", "Plantation owners"],
+    "benefits": "Subsidy on planting material, inputs",
+    "category": "subsidy",
+    "tags": ["oil palm", "edible oil"],
+    "official_link": "https://nmoop.gov.in",
+    "max_benefit": "₹29,000/hectare"
+  },
+  {
+    "id": 43,
+    "name": "Custom Hiring Centres for Farm Machinery",
+    "description": "Establish machinery rental centres.",
+    "eligibility": ["FPOs", "Cooperatives", "Entrepreneurs"],
+    "benefits": "40-80% subsidy on machinery",
+    "category": "subsidy",
+    "tags": ["machinery rental", "custom hiring"],
+    "official_link": "https://farmech.dac.gov.in",
+    "max_benefit": "₹24 lakh"
+  },
+  {
+    "id": 44,
+    "name": "Kisan Rail",
+    "description": "Dedicated rail service for perishable goods.",
+    "eligibility": ["Farmers", "FPOs", "Traders"],
+    "benefits": "Subsidy on transportation cost",
+    "category": "subsidy",
+    "tags": ["transport", "logistics"],
+    "official_link": "https://indianrailways.gov.in"
+  },
+  {
+    "id": 45,
+    "name": "National Mission on Natural Farming",
+    "description": "Promote chemical-free natural farming.",
+    "eligibility": ["Farmers interested in natural farming"],
+    "benefits": "Training, input support, certification",
+    "category": "training",
+    "tags": ["natural farming", "chemical free"],
+    "official_link": "https://naturalfarming.dac.gov.in"
+  },
+  {
+    "id": 46,
+    "name": "Pradhan Mantri Formalisation of Micro Food Enterprises",
+    "description": "Upgrade micro food processing enterprises.",
+    "eligibility": ["Micro enterprises", "SHGs", "FPOs"],
+    "benefits": "35% subsidy on project cost",
+    "category": "credit",
+    "tags": ["food processing", "micro enterprises"],
+    "official_link": "https://mofpi.gov.in",
+    "max_benefit": "₹10 lakh"
+  },
+  {
+    "id": 47,
+    "name": "National Digital Agriculture Mission",
+    "description": "Promote digital technologies in agriculture.",
+    "eligibility": ["All farmers", "Agri-startups"],
+    "benefits": "Support for digital solutions",
+    "category": "training",
+    "tags": ["digital", "technology", "innovation"],
+    "official_link": "https://dac.gov.in"
+  },
+  {
+    "id": 48,
+    "name": "Kisan Drone Promotion Scheme",
+    "description": "Promote use of drones in agriculture.",
+    "eligibility": ["Farmers", "FPOs", "Agri-startups"],
+    "benefits": "50-100% subsidy on drones",
+    "category": "subsidy",
+    "tags": ["drone", "technology", "spraying"],
+    "official_link": "https://agricoop.nic.in",
+    "max_benefit": "₹10 lakh"
+  },
+  {
+    "id": 49,
+    "name": "National Bamboo Development Programme",
+    "description": "Promote bamboo plantation and value addition.",
+    "eligibility": ["Bamboo growers", "Artisans"],
+    "benefits": "Subsidy on plantation, processing",
+    "category": "subsidy",
+    "tags": ["bamboo", "plantation"],
+    "official_link": "https://nbm.nic.in"
+  },
+  {
+    "id": 50,
+    "name": "Integrated Development of Small Ruminants",
+    "description": "Promote sheep and goat farming.",
+    "eligibility": ["Sheep farmers", "Goat farmers", "SHGs"],
+    "benefits": "Subsidy on animals, feed, housing",
+    "category": "subsidy",
+    "tags": ["sheep", "goat", "small ruminants"],
+    "official_link": "https://dahd.nic.in",
+    "max_benefit": "₹2 lakh"
+  },
+  {
+    "id": 51,
+    "name": "National Mission on Medicinal Plants",
+    "description": "Promote cultivation of medicinal plants.",
+    "eligibility": ["Medicinal plant growers", "FPOs"],
+    "benefits": "Subsidy on planting material, processing",
+    "category": "subsidy",
+    "tags": ["medicinal plants", "ayurveda"],
+    "official_link": "https://nmpb.gov.in",
+    "max_benefit": "₹1 lakh/hectare"
+  },
+  {
+    "id": 52,
+    "name": "Farmers Innovation Fund",
+    "description": "Support innovative farming practices.",
+    "eligibility": ["Innovative farmers", "Agri-entrepreneurs"],
+    "benefits": "Grants for innovative projects",
+    "category": "credit",
+    "tags": ["innovation", "research"],
+    "official_link": "https://icar.org.in"
+  },
+  {
+    "id": 53,
+    "name": "National Rural Employment Guarantee Act",
+    "description": "Provide wage employment in rural areas.",
+    "eligibility": ["Rural households", "Unemployed"],
+    "benefits": "100 days of guaranteed wage employment",
+    "category": "credit",
+    "tags": ["employment", "wages"],
+    "official_link": "https://nrega.nic.in",
+    "max_benefit": "₹20,000/year"
+  }
+
+]
